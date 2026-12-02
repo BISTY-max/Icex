@@ -887,72 +887,6 @@ LOCATION:Aula: 1.2 CECO: Avda. Cardenal Herrera Oria 378\, Ed. A
 URL:
 END:VEVENT
 BEGIN:VEVENT
-UID:task-53825@icex-campus
-DTSTAMP:20261116T130000Z
-DTSTART:20261113T163000Z
-DTEND:20261113T163100Z
-SUMMARY:Ejercicio práctico Abedul
-DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite c
- onfirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid).
-LOCATION:
-URL:https://lms.icex.es/mod/assign/view.php?id=53825
-END:VEVENT
-BEGIN:VEVENT
-UID:task-53826@icex-campus
-DTSTAMP:20261116T130000Z
-DTSTART:20261113T163000Z
-DTEND:20261113T163100Z
-SUMMARY:Ejercicio práctico Castaño
-DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite c
- onfirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid).
-LOCATION:
-URL:https://lms.icex.es/mod/assign/view.php?id=53826
-END:VEVENT
-BEGIN:VEVENT
-UID:task-53827@icex-campus
-DTSTAMP:20261116T130000Z
-DTSTART:20261113T163000Z
-DTEND:20261113T163100Z
-SUMMARY:Ejercicio práctico Roble
-DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite c
- onfirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid).
-LOCATION:
-URL:https://lms.icex.es/mod/assign/view.php?id=53827
-END:VEVENT
-BEGIN:VEVENT
-UID:task-53828@icex-campus
-DTSTAMP:20261116T130000Z
-DTSTART:20261113T163000Z
-DTEND:20261113T163100Z
-SUMMARY:Ejercicio práctico Eucalipto
-DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite c
- onfirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid).
-LOCATION:
-URL:https://lms.icex.es/mod/assign/view.php?id=53828
-END:VEVENT
-BEGIN:VEVENT
-UID:task-53829@icex-campus
-DTSTAMP:20261116T130000Z
-DTSTART:20261113T163000Z
-DTEND:20261113T163100Z
-SUMMARY:Ejercicio práctico Encina
-DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite c
- onfirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid).
-LOCATION:
-URL:https://lms.icex.es/mod/assign/view.php?id=53829
-END:VEVENT
-BEGIN:VEVENT
-UID:task-53830@icex-campus
-DTSTAMP:20261116T130000Z
-DTSTART:20261113T163000Z
-DTEND:20261113T163100Z
-SUMMARY:Ejercicio práctico Cálculo financiero: Laurel
-DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite c
- onfirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid).
-LOCATION:
-URL:https://lms.icex.es/mod/assign/view.php?id=53830
-END:VEVENT
-BEGIN:VEVENT
 UID:class-CECO0000596394@icex-campus
 DTSTAMP:20261116T130000Z
 DTSTART:20261116T164500Z
@@ -2060,5 +1994,105 @@ SUMMARY:Publicación de notas — TFM — Segunda convocatoria
 DESCRIPTION:Fecha de la imagen facilitada. No se indica hora.
 LOCATION:
 URL:
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53862@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261116T110000Z
+DTEND:20261116T110100Z
+SUMMARY:Póster Académico (GRUPO F)
+DESCRIPTION:Sector Exterior y Políticas Unión Europea\nFecha límite co
+ nfirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53862
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53865@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261124T163000Z
+DTEND:20261124T163100Z
+SUMMARY:CASO 1 (GRUPO F)
+DESCRIPTION:Fundamentos y estrategias de Marketing / Fundamentals of Mark
+ eting and strategies\nFecha límite confirmada en el LMS el 02/12/2026: 
+ 24/11/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53865
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53825@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261130T163000Z
+DTEND:20261130T163100Z
+SUMMARY:Ejercicio práctico Abedul
+DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite
+  confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53825
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53826@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261130T163000Z
+DTEND:20261130T163100Z
+SUMMARY:Ejercicio práctico Castaño
+DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite
+  confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53826
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53827@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261130T163000Z
+DTEND:20261130T163100Z
+SUMMARY:Ejercicio práctico Roble
+DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite
+  confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53827
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53828@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261130T163000Z
+DTEND:20261130T163100Z
+SUMMARY:Ejercicio práctico Eucalipto
+DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite
+  confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53828
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53829@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261130T163000Z
+DTEND:20261130T163100Z
+SUMMARY:Ejercicio práctico Encina
+DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite
+  confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53829
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53830@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261130T163000Z
+DTEND:20261130T163100Z
+SUMMARY:Ejercicio práctico Cálculo financiero: Laurel
+DESCRIPTION:Fundamentos de contabilidad y finanzas on-line\nFecha límite
+  confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53830
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53856@icex-campus
+DTSTAMP:20261202T190000Z
+DTSTART:20261204T163000Z
+DTEND:20261204T163100Z
+SUMMARY:Sonne und Meer
+DESCRIPTION:Dirección Estratégica\nFecha límite confirmada en el LMS e
+ l 02/12/2026: 04/12/2026 a las 17:30 (Madrid).
+LOCATION:
+URL:https://lms.icex.es/mod/assign/view.php?id=53856
 END:VEVENT
 END:VCALENDAR

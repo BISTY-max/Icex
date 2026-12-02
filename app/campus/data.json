@@ -1,5 +1,5 @@
 {
-  "updated": "10 de noviembre de 2026",
+  "updated": "2 de diciembre de 2026",
   "subjects": [
     {
       "id": "module-53375",
@@ -20,6 +20,14 @@
             {
               "text": "Ex F Economía _final 25-26.pdf",
               "url": "https://lms.icex.es/pluginfile.php/224297/mod_data/content/134156/Ex%20F%20Econom%C3%ADa%20_final%2025-26.pdf"
+            },
+            {
+              "text": "Ex parcial F. Economía MIM 26-27(A)-sol.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224297/mod_data/content/134423/Ex%20parcial%20F.%20Econom%C3%ADa%20MIM%2026-27%28A%29-sol.pdf"
+            },
+            {
+              "text": "Ex parcial F. Economía MIM 26-27(B)-sol.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224297/mod_data/content/134427/Ex%20parcial%20F.%20Econom%C3%ADa%20MIM%2026-27%28B%29-sol.pdf"
             }
           ]
         },
@@ -80,6 +88,14 @@
           "title": "Foro",
           "kind": "Foro",
           "url": "https://lms.icex.es/mod/forum/view.php?id=53380",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53856",
+          "title": "Sonne und Meer",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53856",
           "note": "",
           "files": []
         }
@@ -300,6 +316,14 @@
             {
               "text": "Ex Fuentes información MIM 25-26.pdf",
               "url": "https://lms.icex.es/pluginfile.php/224314/mod_data/content/134164/Ex%20Fuentes%20informaci%C3%B3n%20MIM%2025-26.pdf"
+            },
+            {
+              "text": "Ex_Fuentes de Informacion -26-27(A)_sol.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224314/mod_data/content/134415/Ex_Fuentes%20de%20Informacion%20-26-27%28A%29_sol.pdf"
+            },
+            {
+              "text": "Ex_Fuentes_de_Informacion_26-27(B)_sol.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224314/mod_data/content/134419/Ex_Fuentes_de_Informacion_26-27%28B%29_sol.pdf"
             }
           ]
         },
@@ -408,6 +432,14 @@
           "title": "Caso práctico final",
           "kind": "Tarea",
           "url": "https://lms.icex.es/mod/assign/view.php?id=53398",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53865",
+          "title": "CASO 1 (GRUPO F)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53865",
           "note": "",
           "files": []
         }
@@ -866,7 +898,12 @@
           "kind": "Recurso",
           "url": "https://lms.icex.es/mod/resource/view.php?id=53831",
           "note": "",
-          "files": []
+          "files": [
+            {
+              "text": "Plan de actividades curso online 2026.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/226688/mod_resource/content/27/Plan%20de%20actividades%20curso%20online%202026.pdf"
+            }
+          ]
         },
         {
           "id": "module-53832",
@@ -989,8 +1026,36 @@
             {
               "text": "Sesión 10 y 11 análisis proyectos inversión.pdf",
               "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134383/Sesi%C3%B3n%2010%20y%2011%20an%C3%A1lisis%20proyectos%20inversi%C3%B3n.pdf"
+            },
+            {
+              "text": "Empresas análisis EF 26 27 resuelto.xls",
+              "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134395/Empresas%20an%C3%A1lisis%20EF%2026%2027%20resuelto.xls"
+            },
+            {
+              "text": "Empresas análisis EF 26 27 PLANTILLA.xls",
+              "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134399/Empresas%20an%C3%A1lisis%20EF%2026%2027%20PLANTILLA.xls"
+            },
+            {
+              "text": "soluciones ejercicios analisis inversiones 26 27.xlsx",
+              "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134435/soluciones%20ejercicios%20analisis%20inversiones%2026%2027.xlsx"
+            },
+            {
+              "text": "Ex parc contafinan 26-27(A)_sol.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134387/Ex%20parc%20contafinan%2026-27%28A%29_sol.pdf"
+            },
+            {
+              "text": "Ex parc contafinan 26-27(B)_sol.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134391/Ex%20parc%20contafinan%2026-27%28B%29_sol.pdf"
             }
           ]
+        },
+        {
+          "id": "module-53418",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53418",
+          "note": "",
+          "files": []
         }
       ]
     },
@@ -1284,6 +1349,34 @@
             {
               "text": "The Road to the Summit (Sessions 9 to 14) (1).pdf",
               "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134315/The%20Road%20to%20the%20Summit%20%28Sessions%209%20to%2014%29%20%281%29.pdf"
+            },
+            {
+              "text": "ICEX-CECO_SESSION_10_Odhrán.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134495/ICEX-CECO_SESSION_10_Odhra%CC%81n.pdf"
+            },
+            {
+              "text": "ICEX-CECO_SESSION_11_HD (1).pptx.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134499/ICEX-CECO_SESSION_11_HD%20%281%29.pptx.pdf"
+            },
+            {
+              "text": "ICEX-CECO_SESSION_12_v3 (1).pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134503/ICEX-CECO_SESSION_12_v3%20%281%29.pdf"
+            },
+            {
+              "text": "ICEX-CECO_SESSION_13.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134507/ICEX-CECO_SESSION_13.pdf"
+            },
+            {
+              "text": "Negotiation Portfolio Instructions for Students.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134511/Negotiation%20Portfolio%20Instructions%20for%20Students.pdf"
+            },
+            {
+              "text": "SESSION_8_v3_Odhrán.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134403/SESSION_8_v3_Odhra%CC%81n.pdf"
+            },
+            {
+              "text": "SESSION_9_Odhrán.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134407/SESSION_9_Odhra%CC%81n.pdf"
             }
           ]
         },
@@ -1344,6 +1437,14 @@
             {
               "text": "Sesión 8_Comercio digital y otros.pdf",
               "url": "https://lms.icex.es/pluginfile.php/224372/mod_data/content/134140/Sesi%C3%B3n%208_Comercio%20digital%20y%20otros.pdf"
+            },
+            {
+              "text": "Ejercicio práctico Política comercial UE .pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224372/mod_data/content/134411/Ejercicio%20pr%C3%A1ctico%20Pol%C3%ADtica%20comercial%20UE%20.pdf"
+            },
+            {
+              "text": "Sesión 9_Taller sobre Inversiones Exteriores.pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224372/mod_data/content/134431/Sesi%C3%B3n%209_Taller%20sobre%20Inversiones%20Exteriores.pdf"
             }
           ]
         },
@@ -1360,6 +1461,62 @@
           "title": "Póster Académico",
           "kind": "Tarea",
           "url": "https://lms.icex.es/mod/assign/view.php?id=53839",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53857",
+          "title": "Póster Académico (GRUPO A)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53857",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53858",
+          "title": "Póster Académico (GRUPO B)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53858",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53859",
+          "title": "Póster Académico (GRUPO C)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53859",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53860",
+          "title": "Póster Académico (GRUPO D)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53860",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53861",
+          "title": "Póster Académico (GRUPO E)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53861",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53862",
+          "title": "Póster Académico (GRUPO F)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53862",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53863",
+          "title": "Póster Académico (GRUPO G)",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53863",
           "note": "",
           "files": []
         }
@@ -1415,6 +1572,18 @@
             {
               "text": "EPÍGRAFE 5, CAPÍTULO 2 DEL MANUAL DE INTERNACIONALIZACIÓN (revisado).pdf",
               "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134371/EP%C3%8DGRAFE%205%2C%20CAP%C3%8DTULO%202%20DEL%20MANUAL%20DE%20INTERNACIONALIZACI%C3%93N%20%28revisado%29.pdf"
+            },
+            {
+              "text": "NH, AC y City el líder, el destino y el plan — MUGIE (2).pptx",
+              "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134439/NH%2C%20AC%20y%20City%20el%20l%C3%ADder%2C%20el%20destino%20y%20el%20plan%20%E2%80%94%20MUGIE%20%282%29.pptx"
+            },
+            {
+              "text": "Caso NH Hoteles - cierre del caso.docx",
+              "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134443/Caso%20NH%20Hoteles%20-%20cierre%20del%20caso.docx"
+            },
+            {
+              "text": "UN NUEVO MARCO ESTRATÉGICO PARA EL SECTOR HOTELERO DIRIGIDO A EJECUTIVOS (5).pdf",
+              "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134447/UN%20NUEVO%20MARCO%20ESTRAT%C3%89GICO%20PARA%20EL%20SECTOR%20HOTELERO%20DIRIGIDO%20A%20EJECUTIVOS%20%285%29.pdf"
             }
           ]
         },
@@ -1431,6 +1600,14 @@
           "title": "Caso ACERINOX",
           "kind": "Cuestionario",
           "url": "https://lms.icex.es/mod/quiz/view.php?id=53596",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53595",
+          "title": "Caso NH HOTELES",
+          "kind": "Cuestionario",
+          "url": "https://lms.icex.es/mod/quiz/view.php?id=53595",
           "note": "",
           "files": []
         }
@@ -1522,48 +1699,48 @@
       "title": "Ejercicio práctico Abedul",
       "url": "https://lms.icex.es/mod/assign/view.php?id=53825",
       "subject": "Fundamentos de contabilidad y finanzas on-line",
-      "due": "2026-11-13T17:30:00+01:00",
-      "description": "Fecha límite confirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid)."
+      "due": "2026-11-30T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid)."
     },
     {
       "id": "53826",
       "title": "Ejercicio práctico Castaño",
       "url": "https://lms.icex.es/mod/assign/view.php?id=53826",
       "subject": "Fundamentos de contabilidad y finanzas on-line",
-      "due": "2026-11-13T17:30:00+01:00",
-      "description": "Fecha límite confirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid)."
+      "due": "2026-11-30T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid)."
     },
     {
       "id": "53827",
       "title": "Ejercicio práctico Roble",
       "url": "https://lms.icex.es/mod/assign/view.php?id=53827",
       "subject": "Fundamentos de contabilidad y finanzas on-line",
-      "due": "2026-11-13T17:30:00+01:00",
-      "description": "Fecha límite confirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid)."
+      "due": "2026-11-30T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid)."
     },
     {
       "id": "53828",
       "title": "Ejercicio práctico Eucalipto",
       "url": "https://lms.icex.es/mod/assign/view.php?id=53828",
       "subject": "Fundamentos de contabilidad y finanzas on-line",
-      "due": "2026-11-13T17:30:00+01:00",
-      "description": "Fecha límite confirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid)."
+      "due": "2026-11-30T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid)."
     },
     {
       "id": "53829",
       "title": "Ejercicio práctico Encina",
       "url": "https://lms.icex.es/mod/assign/view.php?id=53829",
       "subject": "Fundamentos de contabilidad y finanzas on-line",
-      "due": "2026-11-13T17:30:00+01:00",
-      "description": "Fecha límite confirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid)."
+      "due": "2026-11-30T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid)."
     },
     {
       "id": "53830",
       "title": "Ejercicio práctico Cálculo financiero: Laurel",
       "url": "https://lms.icex.es/mod/assign/view.php?id=53830",
       "subject": "Fundamentos de contabilidad y finanzas on-line",
-      "due": "2026-11-13T17:30:00+01:00",
-      "description": "Fecha límite confirmada en el LMS el 10/11/2026: 13/11/2026 a las 17:30 (Madrid)."
+      "due": "2026-11-30T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 30/11/2026 a las 17:30 (Madrid)."
     },
     {
       "id": "53434",
@@ -1636,6 +1813,78 @@
       "subject": "Sector Exterior y Políticas Unión Europea",
       "due": "2026-11-03T10:30:00+01:00",
       "description": "Fecha límite confirmada en el LMS el 10/11/2026: 03/11/2026 a las 10:30 (Madrid)."
+    },
+    {
+      "id": "53856",
+      "title": "Sonne und Meer",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53856",
+      "subject": "Dirección Estratégica",
+      "due": "2026-12-04T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 04/12/2026 a las 17:30 (Madrid)."
+    },
+    {
+      "id": "53865",
+      "title": "CASO 1 (GRUPO F)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53865",
+      "subject": "Fundamentos y estrategias de Marketing / Fundamentals of Marketing and strategies",
+      "due": "2026-11-24T17:30:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 24/11/2026 a las 17:30 (Madrid)."
+    },
+    {
+      "id": "53857",
+      "title": "Póster Académico (GRUPO A)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53857",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "due": "2026-11-16T12:00:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
+    },
+    {
+      "id": "53858",
+      "title": "Póster Académico (GRUPO B)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53858",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "due": "2026-11-16T12:00:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
+    },
+    {
+      "id": "53859",
+      "title": "Póster Académico (GRUPO C)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53859",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "due": "2026-11-16T12:00:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
+    },
+    {
+      "id": "53860",
+      "title": "Póster Académico (GRUPO D)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53860",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "due": "2026-11-16T12:00:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
+    },
+    {
+      "id": "53861",
+      "title": "Póster Académico (GRUPO E)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53861",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "due": "2026-11-16T12:00:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
+    },
+    {
+      "id": "53862",
+      "title": "Póster Académico (GRUPO F)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53862",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "due": "2026-11-16T12:00:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
+    },
+    {
+      "id": "53863",
+      "title": "Póster Académico (GRUPO G)",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53863",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "due": "2026-11-16T12:00:00+01:00",
+      "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
     }
   ],
   "files": [
@@ -2472,6 +2721,138 @@
       "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134371/EP%C3%8DGRAFE%205%2C%20CAP%C3%8DTULO%202%20DEL%20MANUAL%20DE%20INTERNACIONALIZACI%C3%93N%20%28revisado%29.pdf",
       "subject": "Estrategia Avanzada: Casos de empresas internacionalizadas",
       "subjectId": "module-53592"
+    },
+    {
+      "text": "Ex parcial F. Economía MIM 26-27(A)-sol.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224297/mod_data/content/134423/Ex%20parcial%20F.%20Econom%C3%ADa%20MIM%2026-27%28A%29-sol.pdf",
+      "subject": "Fundamentos de Economía",
+      "subjectId": "module-53375"
+    },
+    {
+      "text": "Ex parcial F. Economía MIM 26-27(B)-sol.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224297/mod_data/content/134427/Ex%20parcial%20F.%20Econom%C3%ADa%20MIM%2026-27%28B%29-sol.pdf",
+      "subject": "Fundamentos de Economía",
+      "subjectId": "module-53375"
+    },
+    {
+      "text": "Ex_Fuentes de Informacion -26-27(A)_sol.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224314/mod_data/content/134415/Ex_Fuentes%20de%20Informacion%20-26-27%28A%29_sol.pdf",
+      "subject": "Investigación Comercial I - Fuentes de información Económica y Comercial /  Market research I - Economic and commercial information sources",
+      "subjectId": "module-53392"
+    },
+    {
+      "text": "Ex_Fuentes_de_Informacion_26-27(B)_sol.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224314/mod_data/content/134419/Ex_Fuentes_de_Informacion_26-27%28B%29_sol.pdf",
+      "subject": "Investigación Comercial I - Fuentes de información Económica y Comercial /  Market research I - Economic and commercial information sources",
+      "subjectId": "module-53392"
+    },
+    {
+      "text": "Empresas análisis EF 26 27 resuelto.xls",
+      "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134395/Empresas%20an%C3%A1lisis%20EF%2026%2027%20resuelto.xls",
+      "subject": "Fundamentos de contabilidad y finanzas (presencial)",
+      "subjectId": "module-53416"
+    },
+    {
+      "text": "Empresas análisis EF 26 27 PLANTILLA.xls",
+      "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134399/Empresas%20an%C3%A1lisis%20EF%2026%2027%20PLANTILLA.xls",
+      "subject": "Fundamentos de contabilidad y finanzas (presencial)",
+      "subjectId": "module-53416"
+    },
+    {
+      "text": "soluciones ejercicios analisis inversiones 26 27.xlsx",
+      "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134435/soluciones%20ejercicios%20analisis%20inversiones%2026%2027.xlsx",
+      "subject": "Fundamentos de contabilidad y finanzas (presencial)",
+      "subjectId": "module-53416"
+    },
+    {
+      "text": "Ex parc contafinan 26-27(A)_sol.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134387/Ex%20parc%20contafinan%2026-27%28A%29_sol.pdf",
+      "subject": "Fundamentos de contabilidad y finanzas (presencial)",
+      "subjectId": "module-53416"
+    },
+    {
+      "text": "Ex parc contafinan 26-27(B)_sol.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224338/mod_data/content/134391/Ex%20parc%20contafinan%2026-27%28B%29_sol.pdf",
+      "subject": "Fundamentos de contabilidad y finanzas (presencial)",
+      "subjectId": "module-53416"
+    },
+    {
+      "text": "ICEX-CECO_SESSION_10_Odhrán.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134495/ICEX-CECO_SESSION_10_Odhra%CC%81n.pdf",
+      "subject": "Communication and Negotiation Skills",
+      "subjectId": "module-53445"
+    },
+    {
+      "text": "ICEX-CECO_SESSION_11_HD (1).pptx.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134499/ICEX-CECO_SESSION_11_HD%20%281%29.pptx.pdf",
+      "subject": "Communication and Negotiation Skills",
+      "subjectId": "module-53445"
+    },
+    {
+      "text": "ICEX-CECO_SESSION_12_v3 (1).pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134503/ICEX-CECO_SESSION_12_v3%20%281%29.pdf",
+      "subject": "Communication and Negotiation Skills",
+      "subjectId": "module-53445"
+    },
+    {
+      "text": "ICEX-CECO_SESSION_13.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134507/ICEX-CECO_SESSION_13.pdf",
+      "subject": "Communication and Negotiation Skills",
+      "subjectId": "module-53445"
+    },
+    {
+      "text": "Negotiation Portfolio Instructions for Students.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134511/Negotiation%20Portfolio%20Instructions%20for%20Students.pdf",
+      "subject": "Communication and Negotiation Skills",
+      "subjectId": "module-53445"
+    },
+    {
+      "text": "SESSION_8_v3_Odhrán.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134403/SESSION_8_v3_Odhra%CC%81n.pdf",
+      "subject": "Communication and Negotiation Skills",
+      "subjectId": "module-53445"
+    },
+    {
+      "text": "SESSION_9_Odhrán.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224367/mod_data/content/134407/SESSION_9_Odhra%CC%81n.pdf",
+      "subject": "Communication and Negotiation Skills",
+      "subjectId": "module-53445"
+    },
+    {
+      "text": "Ejercicio práctico Política comercial UE .pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224372/mod_data/content/134411/Ejercicio%20pr%C3%A1ctico%20Pol%C3%ADtica%20comercial%20UE%20.pdf",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "subjectId": "module-53450"
+    },
+    {
+      "text": "Sesión 9_Taller sobre Inversiones Exteriores.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224372/mod_data/content/134431/Sesi%C3%B3n%209_Taller%20sobre%20Inversiones%20Exteriores.pdf",
+      "subject": "Sector Exterior y Políticas Unión Europea",
+      "subjectId": "module-53450"
+    },
+    {
+      "text": "NH, AC y City el líder, el destino y el plan — MUGIE (2).pptx",
+      "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134439/NH%2C%20AC%20y%20City%20el%20l%C3%ADder%2C%20el%20destino%20y%20el%20plan%20%E2%80%94%20MUGIE%20%282%29.pptx",
+      "subject": "Estrategia Avanzada: Casos de empresas internacionalizadas",
+      "subjectId": "module-53592"
+    },
+    {
+      "text": "Caso NH Hoteles - cierre del caso.docx",
+      "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134443/Caso%20NH%20Hoteles%20-%20cierre%20del%20caso.docx",
+      "subject": "Estrategia Avanzada: Casos de empresas internacionalizadas",
+      "subjectId": "module-53592"
+    },
+    {
+      "text": "UN NUEVO MARCO ESTRATÉGICO PARA EL SECTOR HOTELERO DIRIGIDO A EJECUTIVOS (5).pdf",
+      "url": "https://lms.icex.es/pluginfile.php/224514/mod_data/content/134447/UN%20NUEVO%20MARCO%20ESTRAT%C3%89GICO%20PARA%20EL%20SECTOR%20HOTELERO%20DIRIGIDO%20A%20EJECUTIVOS%20%285%29.pdf",
+      "subject": "Estrategia Avanzada: Casos de empresas internacionalizadas",
+      "subjectId": "module-53592"
+    },
+    {
+      "text": "Plan de actividades curso online 2026.pdf",
+      "url": "https://lms.icex.es/pluginfile.php/226688/mod_resource/content/27/Plan%20de%20actividades%20curso%20online%202026.pdf",
+      "subject": "Fundamentos de contabilidad y finanzas on-line",
+      "subjectId": "module-53823"
     }
   ],
   "guides": [
