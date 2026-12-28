@@ -1,5 +1,5 @@
 {
-  "updated": "2 de diciembre de 2026",
+  "updated": "28 de diciembre de 2026",
   "subjects": [
     {
       "id": "module-53375",
@@ -1079,6 +1079,38 @@
           "url": "https://lms.icex.es/mod/forum/view.php?id=53423",
           "note": "",
           "files": []
+        },
+        {
+          "id": "module-53424",
+          "title": "Actividad de redacción 1",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53424",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53425",
+          "title": "Actividad de redacción 2",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53425",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53426",
+          "title": "Actividad de redacción 3",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53426",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53427",
+          "title": "Actividad de redacción 4",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53427",
+          "note": "",
+          "files": []
         }
       ]
     },
@@ -1209,6 +1241,22 @@
           "title": "Ejercicios restantes de la sesión 7",
           "kind": "Tarea",
           "url": "https://lms.icex.es/mod/assign/view.php?id=53440",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53432",
+          "title": "Carpeta de Taller individual",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53432",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53433",
+          "title": "Carpeta de Taller grupal",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53433",
           "note": "",
           "files": []
         }
@@ -1635,6 +1683,270 @@
           "files": []
         }
       ]
+    },
+    {
+      "id": "module-53460",
+      "title": "Marketing Internacional / International Marketing",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53461",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53461",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53462",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53462",
+          "note": "",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "module-53520",
+      "title": "Finanzas internacionales a corto plazo",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53521",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53521",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53522",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53522",
+          "note": "",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "module-53523",
+      "title": "Finanzas internacionales a largo plazo / International finance : Medium- and Long- term financing",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53524",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53524",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53525",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53525",
+          "note": "",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "module-53526",
+      "title": "Transporte y Logística Internacional",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53527",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53527",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53528",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53528",
+          "note": "",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "module-53531",
+      "title": "Fiscalidad Internacional",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53532",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53532",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53533",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53533",
+          "note": "",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "module-53534",
+      "title": "Entorno Jurídico. Contratación Internacional",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53535",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53535",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53536",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53536",
+          "note": "",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "module-53537",
+      "title": "Business analytics",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53538",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53538",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53539",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53539",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53889",
+          "title": "Tarea AP1",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53889",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53890",
+          "title": "Tarea AP2",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53890",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53891",
+          "title": "Tarea AP3",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53891",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53892",
+          "title": "Tarea AP4",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53892",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53893",
+          "title": "Prueba individual BA",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53893",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53894",
+          "title": "Tarea AP5",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53894",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53895",
+          "title": "Tarea AP6",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53895",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53896",
+          "title": "Tarea AP7",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53896",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53897",
+          "title": "Tarea AP8",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53897",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53898",
+          "title": "Trabajo en grupo «Caso IA»",
+          "kind": "Tarea",
+          "url": "https://lms.icex.es/mod/assign/view.php?id=53898",
+          "note": "",
+          "files": []
+        }
+      ]
+    },
+    {
+      "id": "module-53547",
+      "title": "Desarrollo y gestión internacional de e-Business / e-Business: international implementation and management.",
+      "phase": "Fase II",
+      "resources": [
+        {
+          "id": "module-53548",
+          "title": "Documentación",
+          "kind": "Documentación",
+          "url": "https://lms.icex.es/mod/data/view.php?id=53548",
+          "note": "",
+          "files": []
+        },
+        {
+          "id": "module-53549",
+          "title": "Foro",
+          "kind": "Foro",
+          "url": "https://lms.icex.es/mod/forum/view.php?id=53549",
+          "note": "",
+          "files": []
+        }
+      ]
     }
   ],
   "tasks": [
@@ -1885,6 +2197,134 @@
       "subject": "Sector Exterior y Políticas Unión Europea",
       "due": "2026-11-16T12:00:00+01:00",
       "description": "Fecha límite confirmada en el LMS el 02/12/2026: 16/11/2026 a las 12:00 (Madrid)."
+    },
+    {
+      "id": "53424",
+      "title": "Actividad de redacción 1",
+      "subject": "Taller de escritura on-line",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53424",
+      "due": "2027-01-20T17:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. Reflexión de cien palabras sobre el papel de las ofecomes, el comercio y las relaciones pacíficas entre empresas y países."
+    },
+    {
+      "id": "53425",
+      "title": "Actividad de redacción 2",
+      "subject": "Taller de escritura on-line",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53425",
+      "due": "2027-02-15T17:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. Cien palabras sobre oratoria: camino inductivo, argumentos, ejemplos y conclusiones. Incluir dos puntos, comillas latinas y rayas o paréntesis."
+    },
+    {
+      "id": "53426",
+      "title": "Actividad de redacción 3",
+      "subject": "Taller de escritura on-line",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53426",
+      "due": "2027-03-10T17:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. Cien palabras sobre motivación, disciplina y superación del desánimo, con argumentos y recursos de apoyo."
+    },
+    {
+      "id": "53427",
+      "title": "Actividad de redacción 4",
+      "subject": "Taller de escritura on-line",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53427",
+      "due": "2027-04-05T17:30:00+02:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. Cien palabras sobre imagen profesional, modales, cortesía y preparación."
+    },
+    {
+      "id": "53432",
+      "title": "Carpeta de Taller individual",
+      "subject": "Taller de Escritura",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53432",
+      "due": "2026-12-18T17:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53433",
+      "title": "Carpeta de Taller grupal",
+      "subject": "Taller de Escritura",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53433",
+      "due": "2026-12-18T17:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53889",
+      "title": "Tarea AP1",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53889",
+      "due": "2027-01-14T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53890",
+      "title": "Tarea AP2",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53890",
+      "due": "2027-01-15T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53891",
+      "title": "Tarea AP3",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53891",
+      "due": "2027-01-22T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53892",
+      "title": "Tarea AP4",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53892",
+      "due": "2027-01-28T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53893",
+      "title": "Prueba individual BA",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53893",
+      "due": "2027-01-29T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53894",
+      "title": "Tarea AP5",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53894",
+      "due": "2026-02-05T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. El LMS publica 05/02/2026, fecha anterior al curso. Pendiente de confirmación por el profesor; no se ha cambiado el año por suposición."
+    },
+    {
+      "id": "53895",
+      "title": "Tarea AP6",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53895",
+      "due": "2027-02-12T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53896",
+      "title": "Tarea AP7",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53896",
+      "due": "2027-02-18T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53897",
+      "title": "Tarea AP8",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53897",
+      "due": "2027-02-25T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. "
+    },
+    {
+      "id": "53898",
+      "title": "Trabajo en grupo «Caso IA»",
+      "subject": "Business analytics",
+      "url": "https://lms.icex.es/mod/assign/view.php?id=53898",
+      "due": "2027-03-02T09:30:00+01:00",
+      "description": "Fecha publicada en el LMS y comprobada el 28/12/2026. Una única persona de cada equipo realiza la entrega el día anterior a las presentaciones."
     }
   ],
   "files": [
