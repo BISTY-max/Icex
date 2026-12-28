@@ -2095,4 +2095,173 @@ DESCRIPTION:Dirección Estratégica\nFecha límite confirmada en el LMS e
 LOCATION:
 URL:https://lms.icex.es/mod/assign/view.php?id=53856
 END:VEVENT
+BEGIN:VEVENT
+UID:task-53424@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270120T163000Z
+DTEND:20270120T163100Z
+SUMMARY:Actividad de redacción 1
+DESCRIPTION:Taller de escritura on-line\nFecha publicada en el LMS y comp
+ robada el 28/12/2026. Reflexión de cien palabras sobre el papel de las 
+ ofecomes\, el comercio y las relaciones pacíficas entre empresas y paí
+ ses.
+URL:https://lms.icex.es/mod/assign/view.php?id=53424
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53425@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270215T163000Z
+DTEND:20270215T163100Z
+SUMMARY:Actividad de redacción 2
+DESCRIPTION:Taller de escritura on-line\nFecha publicada en el LMS y comp
+ robada el 28/12/2026. Cien palabras sobre oratoria: camino inductivo\, a
+ rgumentos\, ejemplos y conclusiones. Incluir dos puntos\, comillas latin
+ as y rayas o paréntesis.
+URL:https://lms.icex.es/mod/assign/view.php?id=53425
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53426@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270310T163000Z
+DTEND:20270310T163100Z
+SUMMARY:Actividad de redacción 3
+DESCRIPTION:Taller de escritura on-line\nFecha publicada en el LMS y comp
+ robada el 28/12/2026. Cien palabras sobre motivación\, disciplina y sup
+ eración del desánimo\, con argumentos y recursos de apoyo.
+URL:https://lms.icex.es/mod/assign/view.php?id=53426
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53427@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270405T153000Z
+DTEND:20270405T153100Z
+SUMMARY:Actividad de redacción 4
+DESCRIPTION:Taller de escritura on-line\nFecha publicada en el LMS y comp
+ robada el 28/12/2026. Cien palabras sobre imagen profesional\, modales\,
+  cortesía y preparación.
+URL:https://lms.icex.es/mod/assign/view.php?id=53427
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53432@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20261218T163000Z
+DTEND:20261218T163100Z
+SUMMARY:Carpeta de Taller individual
+DESCRIPTION:Taller de Escritura\nFecha publicada en el LMS y comprobada e
+ l 28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53432
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53433@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20261218T163000Z
+DTEND:20261218T163100Z
+SUMMARY:Carpeta de Taller grupal
+DESCRIPTION:Taller de Escritura\nFecha publicada en el LMS y comprobada e
+ l 28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53433
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53889@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270114T083000Z
+DTEND:20270114T083100Z
+SUMMARY:Tarea AP1
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53889
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53890@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270115T083000Z
+DTEND:20270115T083100Z
+SUMMARY:Tarea AP2
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53890
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53891@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270122T083000Z
+DTEND:20270122T083100Z
+SUMMARY:Tarea AP3
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53891
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53892@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270128T083000Z
+DTEND:20270128T083100Z
+SUMMARY:Tarea AP4
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53892
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53893@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270129T083000Z
+DTEND:20270129T083100Z
+SUMMARY:Prueba individual BA
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53893
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53894@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20260205T083000Z
+DTEND:20260205T083100Z
+SUMMARY:Tarea AP5
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. El LMS publica 05/02/2026\, fecha anterior al curso. Pendie
+ nte de confirmación por el profesor\; no se ha cambiado el año por sup
+ osición.
+URL:https://lms.icex.es/mod/assign/view.php?id=53894
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53895@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270212T083000Z
+DTEND:20270212T083100Z
+SUMMARY:Tarea AP6
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53895
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53896@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270218T083000Z
+DTEND:20270218T083100Z
+SUMMARY:Tarea AP7
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53896
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53897@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270225T083000Z
+DTEND:20270225T083100Z
+SUMMARY:Tarea AP8
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. 
+URL:https://lms.icex.es/mod/assign/view.php?id=53897
+END:VEVENT
+BEGIN:VEVENT
+UID:task-53898@icex-campus
+DTSTAMP:20261228T120000Z
+DTSTART:20270302T083000Z
+DTEND:20270302T083100Z
+SUMMARY:Trabajo en grupo «Caso IA»
+DESCRIPTION:Business analytics\nFecha publicada en el LMS y comprobada el
+  28/12/2026. Una única persona de cada equipo realiza la entrega el dí
+ a anterior a las presentaciones.
+URL:https://lms.icex.es/mod/assign/view.php?id=53898
+END:VEVENT
 END:VCALENDAR
